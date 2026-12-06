@@ -1,6 +1,6 @@
 import Button from "@/components/Button";
 import Comments from "@/components/Comments";
-// import Likes from "@/components/Likes";
+import Likes from "@/components/Likes";
 import Loading from "@/components/Loading";
 import Views from "@/components/Views";
 import Link from "next/link";
@@ -49,7 +49,7 @@ const Blogs = () => {
         </ol> */}
         <div className="blog-links">
           <br />
-          {/* <Likes /> */}
+           <Likes />
           <Button />
           <Comments />
           <Views />
