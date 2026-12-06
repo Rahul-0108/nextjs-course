@@ -1,10 +1,10 @@
-// "use client";
+"use client";
 
 import { useState } from "react";
 
 export default function Likes() {
-  const [likesCount, setLikesCount] = useState(0);
-  // console.log(window);
+  const [likesCount, setLikesCount] = useState(2);
+  console.log(likesCount);
   // if (typeof window !== "undefined") {
   //   console.log(window);
   // }
