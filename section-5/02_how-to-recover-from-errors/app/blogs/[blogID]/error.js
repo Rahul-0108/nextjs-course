@@ -10,7 +10,7 @@ export default function Error({ error, reset }) {
       <p>Something went wrong</p>
       <button
         onClick={() => {
-          // on click on button, backend call will be made to refetch rsc data 
+          // on click on button, backend call will be made to refetch rsc data every time
           // and reset the page
           // here the page is dynamic
           startTransition(() => {
