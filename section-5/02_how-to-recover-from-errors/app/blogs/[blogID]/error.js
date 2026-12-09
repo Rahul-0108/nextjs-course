@@ -12,6 +12,7 @@ export default function Error({ error, reset }) {
         onClick={() => {
           // on click on button, backend call will be made to refetch rsc data 
           // and reset the page
+          // here the page is dynamic
           startTransition(() => {
             router.refresh();
             reset();
