@@ -1,7 +1,7 @@
 "use client";
 
 import "./globals.css";
-
+// we need html tags here
 export default function GlobalError() {
   return (
     <html lang="en" className="dark">
