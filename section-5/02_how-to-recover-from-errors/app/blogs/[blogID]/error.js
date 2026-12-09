@@ -10,6 +10,8 @@ export default function Error({ error, reset }) {
       <p>Something went wrong</p>
       <button
         onClick={() => {
+          // on click on button, backend call will be made to refetch rsc data 
+          // and reset the page
           startTransition(() => {
             router.refresh();
             reset();
