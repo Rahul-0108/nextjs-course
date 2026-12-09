@@ -1,7 +1,7 @@
 import Header from "@/components/Header";
 import "./globals.css";
 import ThemeProvider from "@/context/ThemeContext";
-
+// make it dynamic otherwise build will fail while generating html static files as we are throwing error
 export const dynamic = "force-dynamic";
 
 export default function RootLayout({ children }) {
