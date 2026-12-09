@@ -8,6 +8,7 @@ export default function Error({ error, reset }) {
       <p>Something went wrong in client side</p>
       <button
         onClick={() => {
+          // do not refeetch rsc but rerender in frontend
           reset();
         }}
       >
