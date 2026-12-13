@@ -1,6 +1,7 @@
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
 
+// support localization middleware
 export default createMiddleware(routing);
 
 export const config = {
