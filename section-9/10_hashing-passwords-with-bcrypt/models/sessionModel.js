@@ -1,5 +1,5 @@
 import mongoose, { Schema } from "mongoose";
-
+// models: An array containing all models associated with this Mongoose instance.
 const Session =
   mongoose.models.Session ||
   mongoose.model("Session", {
