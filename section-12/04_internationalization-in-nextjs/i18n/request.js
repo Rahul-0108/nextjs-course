@@ -4,10 +4,10 @@ import { routing } from "./routing";
 // This middleware is executed on call http://localhost:3000/hi
 export default getRequestConfig(async ({ requestLocale }) => {
   // Typically corresponds to the `[locale]` segment
-  const requested = await requestLocale;
+  const requested = await requestLocale; // hi
   const locale = hasLocale(routing.locales, requested)
     ? requested
-    : routing.defaultLocale;
+    : routing.defaultLocale; // hi
 
   return {
     locale,
