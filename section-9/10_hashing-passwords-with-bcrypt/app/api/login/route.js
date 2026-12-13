@@ -24,8 +24,8 @@ export async function POST(request) {
 
     const session = await Session.create({ userId: user._id });
     cookieStore.set("sid", signCookie(session.id), {
-      httpOnly: true,
-      maxAge: 60 * 60 * 24,
+      httpOnly: true, //  which prevents JavaScript from accessing it (e.g., via document.cookie), helping protect session tokens from XSS‑based theft .
+      maxAge: 60 * 60 * 24, // Sets the cookie to expire after 1 day
     });
 
     return Response.json(
