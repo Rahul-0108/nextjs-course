@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 
 export default function LoginPage() {
+  // This hook allows you to programmatically change routes inside Client Component.
   const router = useRouter();
   const [email, setEmail] = useState("procodrr@gmail.com");
   const [password, setPassword] = useState("123456");
