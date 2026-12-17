@@ -1,4 +1,6 @@
+import Views from "@/components/Views";
 import Link from "next/link";
+import { Suspense } from "react";
 
 export const dynamicParams = false;
 
@@ -13,8 +15,11 @@ export const dynamicParams = false;
 //   return data.map(({ id }) => ({ blogID: `${id}` }));
 // }
 
+
+
 const Blog = async ({ params }) => {
   const { blogID } = await params;
+   await new Promise((resolve) => setTimeout(resolve, 5000));
   console.log("blogID: ", blogID);
   return (
     <>
@@ -46,6 +51,10 @@ const Blog = async ({ params }) => {
         <h1>Welcome to Our Blog {blogID}</h1>
         <h2>Date: {new Date().toLocaleString()}</h2>
         <p>This is blog {blogID} page.</p>
+  // If suspense is not sed, we wont get error but the page will wait 10 s before showing anything
+        <Suspense fallback={"Loading"}>
+        <Views />
+        </Suspense>
       </div>
     </>
   );
