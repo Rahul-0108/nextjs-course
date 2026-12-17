@@ -51,7 +51,7 @@ const Blog = async ({ params }) => {
         <h1>Welcome to Our Blog {blogID}</h1>
         <h2>Date: {new Date().toLocaleString()}</h2>
         <p>This is blog {blogID} page.</p>
-  // If suspense is not sed, we wont get error but the page will wait 10 s before showing anything
+  // If suspense is not used, we wont get error but the page will wait 10 s before showing anything
         <Suspense fallback={"Loading"}>
         <Views />
         </Suspense>
